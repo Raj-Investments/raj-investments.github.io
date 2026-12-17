@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Investments and Insurance Advisors | Raj Kumar Sharma</title>
+<meta name="description" content="Raj Investments and Insurance Advisors: Equity, IPO, Mutual Funds, Insurance, Fixed Deposits and free Demat Account opening. Raj Kumar Sharma, AMFI certified, MDRT.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b1a3d; --navy-2:#13275a; --navy-3:#1c3577;
+    --gold:#f5b800; --gold-2:#ffd34d; --gold-dark:#c99300;
+    --ink:#1a2238; --muted:#5b6478; --bg:#f6f7fb; --white:#fff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1150px,92%);margin-inline:auto}
+  .gold{color:var(--gold)}
+  .serif{font-family:"Playfair Display",Georgia,serif;font-style:italic}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(11,26,61,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(245,184,0,.25)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .brand img{width:52px;height:52px;object-fit:cover;border-radius:50%}
+  .brand b{display:block;font-size:1.05rem;letter-spacing:.5px;line-height:1.2}
+  .brand small{display:block;color:var(--gold);font-weight:600;font-size:.72rem;letter-spacing:1px}
+  .links{display:flex;gap:26px;align-items:center}
+  .links a{color:#dfe5f5;font-size:.93rem;font-weight:500}
+  .links a:hover{color:var(--gold)}
+  .links a.btn-gold{color:var(--navy)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);box-shadow:0 6px 20px rgba(245,184,0,.35)}
+  .btn-green{background:#1fa84f;color:#fff;box-shadow:0 6px 20px rgba(31,168,79,.35)}
+  .btn-outline{border:2px solid var(--gold);color:var(--gold);background:transparent}
+  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+
+  /* Hero */
+  .hero{background:radial-gradient(circle at 80% 20%,var(--navy-3),var(--navy) 60%);color:#fff;padding:80px 0 90px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto -10% -1px -10%;height:70px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:50px;align-items:center}
+  .badge{display:inline-block;border:1px solid rgba(245,184,0,.5);color:var(--gold);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:1px;margin-bottom:18px}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.12;font-weight:800;margin-bottom:12px}
+  .hero .serif{font-size:clamp(1.1rem,2vw,1.4rem);color:var(--gold-2);margin-bottom:18px}
+  .hero p.lead{color:#c9d2ea;max-width:560px;margin-bottom:30px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(245,184,0,.35);border-radius:24px;padding:34px;text-align:center}
+  .hero-card img{width:190px;margin:0 auto 16px;border-radius:50%}
+  .hero-card h3{font-size:1.25rem}
+  .hero-card .cred{color:var(--gold);font-weight:600;font-size:.88rem;margin:4px 0 14px}
+  .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .chips span{background:rgba(245,184,0,.12);color:var(--gold-2);font-size:.75rem;font-weight:600;padding:5px 12px;border-radius:999px}
+
+  /* Sections */
+  section{padding:80px 0}
+  .head{text-align:center;max-width:640px;margin:0 auto 46px}
+  .head .kicker{color:var(--gold-dark);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+  .head h2{font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--navy);line-height:1.2;margin:6px 0 10px}
+  .head p{color:var(--muted)}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:0 4px 24px rgba(11,26,61,.06);border-top:4px solid var(--gold);transition:transform .2s,box-shadow .2s}
+  .svc:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(11,26,61,.12)}
+  .svc .ic{width:58px;height:58px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+  .svc .ic svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{color:var(--navy);font-size:1.2rem;margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:.93rem}
+
+  /* Demat */
+  .demat{background:var(--navy);color:#fff}
+  .demat .head h2{color:#fff}
+  .demat .head p{color:#c9d2ea}
+  .demat-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+  .perks{display:grid;gap:16px;margin-bottom:30px}
+  .perk{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:16px 20px;border-radius:14px}
+  .perk .num{min-width:54px;height:54px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:1.15rem}
+  .perk b{display:block;color:var(--gold-2)}
+  .perk span{color:#c9d2ea;font-size:.92rem}
+  .steps{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+  .steps span{background:rgba(245,184,0,.12);color:var(--gold-2);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:500}
+  .qr-box{background:#fff;color:var(--ink);border-radius:22px;padding:28px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .qr-box .tag{display:inline-block;background:#1a3fd6;color:#fff;font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:8px;margin-bottom:14px}
+  .qr-box img{width:240px;margin:0 auto 12px;border:1px solid #e3e6ee;border-radius:12px;padding:8px}
+  .qr-box .stars{color:#f5a400;font-size:1.2rem;letter-spacing:2px}
+  .qr-box .code{font-weight:800;font-size:1.15rem;letter-spacing:2px;color:var(--navy);margin:6px 0 16px}
+  .qr-box small{color:var(--muted);display:block;margin-bottom:16px}
+  .linkbox{margin-top:18px;border-top:1px dashed #d6dbe7;padding-top:16px}
+  .linkbox .lbl{font-size:.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .linkbox #acc-link{display:block;color:#1a3fd6;font-weight:600;word-break:break-all;margin:4px 0 10px;text-decoration:underline}
+  .link-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .mini{border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 .82rem Poppins,sans-serif;padding:7px 14px;border-radius:999px;cursor:pointer}
+  .mini.wa{background:#25d366;border-color:#25d366;color:#fff}
+  .svc-link{display:inline-block;margin-top:12px;color:#1a3fd6;font-weight:600;font-size:.92rem}
+  .disclaimer{color:#8f9ab8;font-size:.78rem;margin-top:18px}
+
+  /* Why */
+  .why{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .why > div{text-align:center;padding:24px 14px;background:#fff;border-radius:var(--radius);box-shadow:0 4px 20px rgba(11,26,61,.05)}
+  .why .em{font-size:2.2rem;margin-bottom:8px}
+  .why b{display:block;color:var(--navy);font-size:.95rem;margin-bottom:4px}
+  .why span{color:var(--muted);font-size:.85rem}
+
+  /* Contact */
+  .contact{background:linear-gradient(135deg,var(--navy),var(--navy-3));color:#fff;border-radius:26px;padding:50px;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center}
+  .contact img.logo{width:130px;border-radius:50%}
+  .contact h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+  .contact .who{color:var(--gold-2);font-weight:600;margin:6px 0 4px}
+  .contact .phone{font-size:1.6rem;font-weight:800;color:var(--gold);display:inline-block;margin-top:6px}
+  .contact-actions{display:grid;gap:12px}
+  .contact img.seal{width:120px;margin:0 auto;border-radius:50%}
+
+  footer{background:var(--navy);color:#9aa6c6;text-align:center;padding:26px 0;margin-top:80px;font-size:.88rem}
+  footer .serif{color:var(--gold);font-size:1.05rem;display:block;margin-bottom:6px}
+
+  .wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);z-index:60}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+
+  @media (max-width:960px){
+    .hero-grid,.demat-grid{grid-template-columns:1fr}
+    .services{grid-template-columns:repeat(2,1fr)}
+    .why{grid-template-columns:repeat(2,1fr)}
+    .contact{grid-template-columns:1fr;text-align:center;padding:36px 24px}
+    .contact img.logo{margin:0 auto}
+  }
+  @media (max-width:760px){
+    .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px;gap:16px}
+    .links.open{display:flex}
+    .menu-btn{display:block}
+    .services{grid-template-columns:1fr}
+    .brand b{font-size:.9rem}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <img src="assets/logo.png" alt="Raj Investments logo">
+      <div><b>RAJ INVESTMENTS</b><small>AND INSURANCE ADVISORS</small></div>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#demat">Free Demat</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+      <a href="https://a.aonelink.in/ANGOne/iMZLMB5" target="_blank" rel="noopener" class="btn btn-gold">Open Account</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">TRUST &bull; TRANSPARENCY &bull; GROWTH</span>
+      <h1>Your Trusted Partner for <span class="gold">Investments &amp; Insurance</span></h1>
+      <p class="serif">Together, We Invest. Together, We Grow.</p>
+      <p class="lead">Equity, IPOs, Mutual Funds, Insurance, Fixed Deposits and Demat Accounts, all in one place, with personal guidance from an AMFI certified, MDRT advisor.</p>
+      <div class="hero-ctas">
+        <a href="https://a.aonelink.in/ANGOne/iMZLMB5" target="_blank" rel="noopener" class="btn btn-gold">Open Free Demat Account</a>
+        <a href="https://wa.me/917006218145?text=Hello%20Raj%20ji%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="assets/logo.png" alt="Raj Investments emblem">
+      <h3>Raj Kumar Sharma</h3>
+      <div class="cred">AMFI Certified &middot; MDRT</div>
+      <div class="chips"><span>Trusted Advice</span><span>Smart Investments</span><span>Your Dreams</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">What We Offer</div>
+      <h2>Complete Financial Services</h2>
+      <p>Everything you need to grow, protect and manage your money, under one roof.</p>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <h3>Equity</h3>
+        <p>Invest in stocks of leading companies with research-backed guidance for long-term wealth creation.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>IPO</h3>
+        <p>Apply for upcoming IPOs easily and get timely updates on new public issues.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l7 4"/></svg></div>
+        <h3>Mutual Funds</h3>
+        <p>SIP and lump sum investments in carefully selected funds that match your goals and risk profile.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+        <h3>Insurance</h3>
+        <p>Life, health and general insurance plans to protect you and your family's future.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></div>
+        <h3>Fixed Deposits</h3>
+        <p>Safe, assured returns with attractive FD options for steady and secure growth.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h3>Demat Account</h3>
+        <p>Open your Demat account for free with zero account opening charges and low brokerage.</p>
+        <a class="svc-link" href="https://a.aonelink.in/ANGOne/iMZLMB5" target="_blank" rel="noopener">Open account now &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="demat" id="demat">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker" style="color:var(--gold)">Limited Offer</div>
+      <h2>Open Your <span class="gold">FREE</span> Demat Account With Us</h2>
+      <p>Scan the QR code or tap the button below to get started in minutes.</p>
+    </div>
+    <div class="demat-grid">
+      <div>
+        <div class="perks">
+          <div class="perk"><div class="num">&#8377;0</div><div><b>ZERO Account Opening Charges</b><span>Open your account absolutely free</span></div></div>
+          <div class="perk"><div class="num">0</div><div><b>ZERO AMC for 1 Year*</b><span>No annual maintenance charges in the first year</span></div></div>
+          <div class="perk"><div class="num">&darr;</div><div><b>LOWEST Brokerage</b><span>Keep more of your returns</span></div></div>
+          <div class="perk"><div class="num">&#10003;</div><div><b>TRUSTED by Millions</b><span>Advanced trading platform and smart tools</span></div></div>
+        </div>
+        <div class="steps"><span>Simple &amp; Easy</span><span>Secure &amp; Safe</span><span>Quick Account Opening</span><span>24&times;7 Support</span></div>
+      </div>
+      <div class="qr-box">
+        <span class="tag">Scan to Open Account</span>
+        <img src="assets/qr.png" alt="QR code to open a free Demat account">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <small>Rated 5 from 19 reviews</small>
+        <div>Referral Code</div>
+        <div class="code">CHNDIAJLA</div>
+        <a href="https://a.aonelink.in/ANGOne/iMZLMB5" target="_blank" rel="noopener" class="btn btn-green">Open Free Demat Account</a>
+        <small style="margin:12px 0 0">On mobile? Tap the button instead of scanning.</small>
+        <div class="linkbox">
+          <div class="lbl">Account opening link</div>
+          <a id="acc-link" href="https://a.aonelink.in/ANGOne/iMZLMB5" target="_blank" rel="noopener">a.aonelink.in/ANGOne/iMZLMB5</a>
+          <div class="link-actions">
+            <button type="button" class="mini" onclick="copyLink(this)">Copy link</button>
+            <a class="mini wa" href="https://wa.me/?text=Open%20your%20FREE%20Demat%20account%20with%20Raj%20Investments%3A%20https%3A%2F%2Fa.aonelink.in%2FANGOne%2FiMZLMB5" target="_blank" rel="noopener">Share on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="disclaimer">*T&amp;C apply. Investments in securities markets are subject to market risks. Read all related documents carefully before investing.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Why Choose Us</div>
+      <h2>We Appreciate Your Trust &amp; Support</h2>
+      <p>Your trust inspires us to keep delivering the best financial guidance and services.</p>
+    </div>
+    <div class="why">
+      <div><div class="em">&#128737;&#65039;</div><b>Trusted Advice</b><span>For your financial well-being</span></div>
+      <div><div class="em">&#128200;</div><b>Smart Investments</b><span>For a better tomorrow</span></div>
+      <div><div class="em">&#128106;</div><b>Your Dreams</b><span>Our commitment, your success</span></div>
+      <div><div class="em">&#129309;</div><b>Long-Term Partnership</b><span>Thank you for being a part of our journey</span></div>
+      <div><div class="em">&#127919;</div><b>Focus On What Matters</b><span>We handle the rest</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" id="contact">
+  <div class="contact">
+    <img class="logo" src="assets/logo.png" alt="Raj Investments logo">
+    <div>
+      <h2>RAJ INVESTMENTS <span class="gold">AND INSURANCE ADVISORS</span></h2>
+      <div class="who">Raj Kumar Sharma (AMFI Certified, MDRT)</div>
+      <div>Mobile:</div>
+      <a class="phone" href="tel:+917006218145">7006218145</a>
+    </div>
+    <div class="contact-actions">
+      <img class="seal" src="assets/seal.png" alt="Trust, Transparency, Growth">
+      <a href="tel:+917006218145" class="btn btn-gold">&#128222; Call Now</a>
+      <a href="https://wa.me/917006218145" target="_blank" rel="noopener" class="btn btn-green">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span class="serif">&#9733; Focus on What Matters Today, for a Better Tomorrow. &#9733;</span>
+  &copy; <span id="yr"></span> Raj Investments and Insurance Advisors. Mutual fund investments are subject to market risks, read all scheme related documents carefully.
+</footer>
+
+<a class="wa-float" href="https://wa.me/917006218145" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>
+</a>
+
+<script>
+  function copyLink(btn){
+    const url=document.getElementById('acc-link').href;
+    const done=()=>{btn.textContent='Copied!';setTimeout(()=>btn.textContent='Copy link',1800)};
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(done,()=>prompt('Copy this link:',url))}else{prompt('Copy this link:',url)}
+  }
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => document.querySelector('.links').classList.remove('open')));
+</script>
+</body>
+</html>
